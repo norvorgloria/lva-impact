@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedIn Visibility Academy | Impact</title>
+<meta name="description" content="The LinkedIn Visibility Academy helps underserved young Africans, especially women, turn digital skills and visibility into income. Over 2,000 people trained across 30 countries.">
+<meta property="og:title" content="LinkedIn Visibility Academy | Turning visibility into income for young Africans">
+<meta property="og:description" content="Over 2,000 people trained across 30 countries. Building LeapAI, an AI employment assistant, to help 10,000 Africans earn online.">
+<meta property="og:image" content="https://academy.glorianorvor.com/images/gloria-academy-share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2448D8;--blue-d:#162F9A;--navy:#0B1B4D;--sky:#EAF0FF;--yellow:#FFD43B;--ink:#14182B;--soft:#4A5068;--line:#DDE3F3;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--yellow);color:var(--ink);padding:8px 14px;border-radius:6px;z-index:99}
+.skip:focus{left:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-weight:800;color:var(--navy);text-decoration:none;font-size:18px;display:flex;align-items:center;gap:10px}
+.brand span.dot{width:30px;height:30px;border-radius:8px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:14px}
+nav.links a{color:var(--soft);text-decoration:none;font-weight:600;font-size:14px;margin-left:20px}
+nav.links a:hover{color:var(--blue)}
+@media(max-width:880px){nav.links{display:none}}
+.hero{background:radial-gradient(1200px 500px at 80% -10%,#3A62F0 0,transparent 60%),linear-gradient(160deg,var(--navy),#132a78);color:#fff;padding:72px 0 80px}
+.hero .grid{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
+@media(max-width:880px){.hero .grid{grid-template-columns:1fr}}
+.badge{display:inline-block;background:rgba(255,212,59,.15);color:var(--yellow);border:1px solid rgba(255,212,59,.4);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.02em}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:18px 0 18px;font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--yellow)}
+.lead{font-size:19px;color:#D6DEFF;max-width:620px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.y{background:var(--yellow);color:var(--navy)}
+.btn.o{border:2px solid rgba(255,255,255,.5);color:#fff}
+.portrait{border-radius:20px;overflow:hidden;border:4px solid rgba(255,255,255,.15);box-shadow:0 30px 60px rgba(0,0,0,.35);background:#1c3590}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-44px;position:relative}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 10px 30px rgba(11,27,77,.08);min-width:0}
+.stat b{display:block;font-size:clamp(26px,6vw,34px);color:var(--blue);font-weight:800;line-height:1.1}
+.stat span{color:var(--soft);font-size:14px;font-weight:500}
+@media(max-width:880px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:16px}}
+section{padding:84px 0}
+section.alt{background:var(--sky)}
+.eyebrow{color:var(--blue);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;margin:10px 0 16px;color:var(--navy);letter-spacing:-.01em}
+h3{font-size:20px;margin:0 0 8px;color:var(--navy)}
+p.sub{color:var(--soft);max-width:760px;font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+@media(max-width:880px){.cards,.cards.two{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.card p{margin:0;color:var(--soft)}
+.card .tag{display:inline-block;font-size:12px;font-weight:700;color:var(--blue);background:var(--sky);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.num{width:40px;height:40px;border-radius:10px;background:var(--yellow);color:var(--navy);display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:880px){.split{grid-template-columns:1fr}}
+.photo{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.caption{font-size:13px;color:var(--soft);margin-top:8px}
+ul.ticks{list-style:none;padding:0;margin:18px 0 0}
+ul.ticks li{padding-left:32px;position:relative;margin:0 0 12px;color:var(--soft)}
+ul.ticks li::before{content:"";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+ul.ticks li b{color:var(--ink)}
+.story{display:flex;gap:16px;align-items:flex-start}
+.story img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--sky)}
+.story h3{font-size:17px;margin-bottom:2px}
+.story .role{font-size:13px;color:var(--soft);margin-bottom:8px}
+.result{display:inline-block;margin-top:10px;font-weight:700;color:var(--navy);background:#FFF4C8;padding:4px 10px;border-radius:8px;font-size:14px}
+.leap{background:linear-gradient(160deg,#081B40,#10307e);color:#fff;border-radius:24px;padding:48px}
+@media(max-width:640px){.leap{padding:28px 20px}}
+.leap h2{color:#fff}
+.leap p{color:#C9D4FF}
+.leap .cards .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.leap .cards .card h3{color:#fff}
+.leap .cards .card p{color:#C9D4FF}
+table{width:100%;border-collapse:collapse;margin-top:28px;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{background:var(--navy);color:#fff;font-weight:700}
+td:first-child{font-weight:700;color:var(--navy);width:28%}
+.bar{height:12px;border-radius:999px;background:var(--line);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:var(--blue)}
+.budget .row{display:grid;grid-template-columns:1fr auto;gap:12px;margin-bottom:22px}
+.budget .row b{color:var(--navy)}
+.budget .row span{font-weight:800;color:var(--blue)}
+.team{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:32px}
+@media(max-width:880px){.team{grid-template-columns:1fr}}
+.member{display:flex;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.member img{width:96px;height:96px;border-radius:16px;object-fit:cover;flex:none}
+.avatar{width:96px;height:96px;border-radius:16px;flex:none;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:30px;font-weight:800}
+footer{background:var(--navy);color:#C9D4FF;padding:48px 0;font-size:15px}
+footer a{color:var(--yellow)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><span class="dot" aria-hidden="true">in</span>LinkedIn Visibility Academy</a>
+  <nav class="links" aria-label="Main">
+    <a href="#problem">The problem</a><a href="#solution">What we do</a><a href="#impact">Impact</a><a href="#leapai">LeapAI</a><a href="#responsible">Responsible AI</a><a href="#plan">Grant plan</a><a href="#team">Team</a>
+  </nav>
+</div></header>
+
+<main id="main">
+<div class="hero" id="top"><div class="wrap grid">
+  <div>
+    <span class="badge">Move the Mind · Financial Confidence in the Digital Economy</span>
+    <h1>Turning visibility into <em>income</em> for young Africans.</h1>
+    <p class="lead">The LinkedIn Visibility Academy helps underserved young Africans, particularly women, access economic opportunities through digital skills, entrepreneurship education and AI powered tools. We teach people to be seen, chosen and paid online, so they can find jobs, attract clients and grow businesses without needing connections, capital or a visa.</p>
+    <div class="cta">
+      <a class="btn y" href="#impact">See our impact</a>
+      <a class="btn o" href="https://leapai.glorianorvor.com" target="_blank" rel="noopener">Explore LeapAI</a>
+    </div>
+  </div>
+  <div class="portrait"><img src="https://academy.glorianorvor.com/images/gloria-portrait-waist.webp" alt="Gloria Norvor, founder of the LinkedIn Visibility Academy" width="600" height="750"></div>
+</div></div>
+
+<div class="wrap">
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>2,000+</b><span>people trained</span></div>
+    <div class="stat" role="listitem"><b>30</b><span>countries reached</span></div>
+    <div class="stat" role="listitem"><b>34,000+</b><span>LinkedIn community, grown with no ads</span></div>
+    <div class="stat" role="listitem"><b>10,000</b><span>Africans earning online, our goal</span></div>
+  </div>
+</div>
+
+<section id="problem"><div class="wrap split">
+  <div>
+    <div class="eyebrow">The problem</div>
+    <h2>Talent is everywhere in Africa. Visibility and financial confidence are not.</h2>
+    <p class="sub">Millions of young Africans have skills, degrees and ideas, yet they stay locked out of the digital economy. They do not know how to present themselves online, how to find paying work beyond their local market, or how to price, sell and get paid for what they know.</p>
+    <ul class="ticks">
+      <li><b>Invisible online.</b> Weak profiles and no content mean recruiters and clients never find them.</li>
+      <li><b>No network, no access.</b> Opportunities travel through connections that underserved youth and women rarely have.</li>
+      <li><b>Low financial confidence.</b> Many undercharge, give work away for free or never launch an offer at all.</li>
+      <li><b>Women carry the heaviest barrier.</b> Fewer networks, less time and less exposure to digital income paths.</li>
+    </ul>
+  </div>
+  <div>
+    <div class="photo"><img src="https://leapai.glorianorvor.com/images/speaking-ug-bootcamp.jpg" alt="Gloria teaching students at a university bootcamp in Ghana" loading="lazy"></div>
+    <p class="caption">Gloria teaching students at a bootcamp in Ghana.</p>
+  </div>
+</div></section>
+
+<section class="alt" id="solution"><div class="wrap">
+  <div class="eyebrow">What we do</div>
+  <h2>Practical, low cost programmes that turn a phone and a LinkedIn profile into income.</h2>
+  <p class="sub">Founded in Accra by Gloria Norvor, who grew her own LinkedIn from zero to 34,000 followers in 12 months and landed international roles and clients through it, the Academy teaches the exact system she used. Every programme is mobile first and built for people starting with little money and no network.</p>
+  <div class="cards">
+    <div class="card"><span class="tag">Self paced course</span><h3>LinkedIn Visibility Academy</h3><p>10 modules and 50+ videos covering a profile that converts, content that attracts, getting paid, selling without a website through WhatsApp and DMs, and a 90 day visibility plan. Payment by card or mobile money.</p></div>
+    <div class="card"><span class="tag">Live cohort</span><h3>12 Day Content to Clients Challenge</h3><p>An intensive live challenge where participants rebuild their profile, post daily and pitch for opportunities. Cohort 4 alone brought together 242 participants from 14 countries.</p></div>
+    <div class="card"><span class="tag">Free and open</span><h3>Content2CEO: 31 Days of Visibility</h3><p>A free daily live programme on YouTube, open worldwide, covering visibility, sales, delivery, operations, opportunity creation and leverage.</p></div>
+    <div class="card"><span class="tag">AI skills</span><h3>Build Your Brand and Business With AI</h3><p>Live masterclasses that show participants how to use AI tools to plan content, write offers, apply for jobs and run a small business with confidence.</p></div>
+    <div class="card"><span class="tag">Financial confidence</span><h3>Pricing, offers and getting paid</h3><p>Our 4 Money Leaks framework and offer lessons teach people to price their skills, package services, collect payment and stop undercharging.</p></div>
+    <div class="card"><span class="tag">Community</span><h3>Talks, bootcamps and partners</h3><p>Sessions with universities, youth programmes and hubs such as MEST Africa, where participants leave with a written LinkedIn to Opportunity Plan.</p></div>
+  </div>
+</div></section>
+
+<section id="impact"><div class="wrap">
+  <div class="eyebrow">Impact</div>
+  <h2>Real people, real income opportunities.</h2>
+  <p class="sub">Over 2,000 people across 30 countries have trained with us. These are a few of the outcomes our learners have shared.</p>
+  <div class="cards">
+    <div class="card story"><img src="https://academy.glorianorvor.com/images/testimonials/kwadwo.jpg" alt="" loading="lazy"><div><h3>Kwadwo</h3><div class="role">IT professional</div><p>Received a job offer right after Day 1 of the challenge.</p><span class="result">Job offer</span></div></div>
+    <div class="card story"><img src="https://academy.glorianorvor.com/images/testimonials/joycelyn.jpg" alt="" loading="lazy"><div><h3>Joycelyn</h3><div class="role">BI analyst and founder</div><p>Won a nearly five figure gig from outside her network, plus a speaking invitation and recognition in Ghana's tech scene.</p><span class="result">Paid client work</span></div></div>
+    <div class="card story"><img src="https://academy.glorianorvor.com/images/testimonials/learner.jpg" alt="" loading="lazy"><div><h3>Akua</h3><div class="role">CEO and maritime lawyer</div><p>Was headhunted for a role after posting consistently.</p><span class="result">Headhunted</span></div></div>
+    <div class="card story"><img src="https://academy.glorianorvor.com/images/testimonials/bless.jpg" alt="" loading="lazy"><div><h3>Bless</h3><div class="role">Product and UI designer</div><p>Received a job inquiry in week one and a project collaboration in week two.</p><span class="result">Job inquiry and project</span></div></div>
+    <div class="card story"><img src="https://academy.glorianorvor.com/images/testimonials/eunice.jpg" alt="" loading="lazy"><div><h3>Eunice</h3><div class="role">Translator and bilingual coach</div><p>Went from zero to over 5,000 impressions in five days, gained 900+ followers and received unexpected offers.</p><span class="result">New offers</span></div></div>
+    <div class="card story"><img src="https://academy.glorianorvor.com/images/testimonials/seyram.jpg" alt="" loading="lazy"><div><h3>Seyram</h3><div class="role">Journalist and media specialist</div><p>Grew from 77 to over 500 followers in a week, with one post reaching more than 89,000 people.</p><span class="result">Reach that opens doors</span></div></div>
+  </div>
+
+  <h3 style="margin-top:56px">How we measure impact</h3>
+  <table>
+    <thead><tr><th scope="col">What we track</th><th scope="col">How we measure it</th></tr></thead>
+    <tbody>
+      <tr><td>Reach and access</td><td>People trained, countries, share of women and of participants from low income and rural communities, scholarship places given.</td></tr>
+      <tr><td>Skills and confidence</td><td>Before and after self assessments on profile quality, content, pricing and pitching, plus completed 90 day visibility plans.</td></tr>
+      <tr><td>Opportunities</td><td>Interviews, job offers, client enquiries, speaking invitations and partnerships reported at 30, 90 and 180 days.</td></tr>
+      <tr><td>Income</td><td>Participants earning their first online income, new paying clients and change in monthly earnings, reported through follow up surveys.</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="alt" id="leapai"><div class="wrap">
+  <div class="leap">
+    <div class="eyebrow" style="color:var(--yellow)">Our emerging product</div>
+    <h2>LeapAI: an AI employment assistant for people the job market overlooks.</h2>
+    <p>Training opens the door. LeapAI walks people through it every day. It connects young Africans with relevant income generating opportunities, gives personalised career guidance and supports their applications, so that what they learn turns into real earnings.</p>
+    <div class="cards">
+      <div class="card"><div class="num">1</div><h3>A personal plan</h3><p>Users share their skills, goals and situation, and LeapAI builds a step by step plan toward work or clients. This feature is live today.</p></div>
+      <div class="card"><div class="num">2</div><h3>A daily opportunity scout</h3><p>LeapAI searches for remote jobs, gigs, grants and programmes that match each person and fit where they live.</p></div>
+      <div class="card"><div class="num">3</div><h3>Help to apply</h3><p>Guidance on tailoring a CV, writing outreach and preparing for interviews, with progress tracked and the plan adapted to results.</p></div>
+    </div>
+    <div class="cta"><a class="btn y" href="https://leapai.glorianorvor.com" target="_blank" rel="noopener">Visit LeapAI</a></div>
+  </div>
+</div></section>
+
+<section id="responsible"><div class="wrap split">
+  <div>
+    <div class="eyebrow">Responsible AI and inclusive design</div>
+    <h2>Built for the people with the least access, and built to protect them.</h2>
+    <p class="sub">We use AI to widen access, never to replace human judgement or exploit personal data.</p>
+  </div>
+  <ul class="ticks">
+    <li><b>Human in the loop.</b> LeapAI suggests and drafts. People review, decide and submit every application themselves.</li>
+    <li><b>Minimal, consented data.</b> We collect only what is needed to match opportunities, ask for clear consent and never sell personal data.</li>
+    <li><b>Honest guidance.</b> Opportunities are checked against official sources, and we flag scams and pay to apply schemes.</li>
+    <li><b>Mobile first and low data.</b> Lessons and tools work on basic smartphones, with WhatsApp support for people with limited data.</li>
+    <li><b>Accessible by design.</b> Plain English, captions on video lessons, high contrast pages and screen reader friendly layouts.</li>
+    <li><b>Affordable.</b> Free live programmes, mobile money payments and scholarship places for women and underserved youth.</li>
+  </ul>
+</div></section>
+
+<section class="alt" id="plan"><div class="wrap split">
+  <div>
+    <div class="eyebrow">How we would use a MoveNow grant</div>
+    <h2>From training to earning, at scale.</h2>
+    <p class="sub">Our goal is to empower 10,000 Africans to earn online. A MoveNow grant would fund a free, women focused cohort of the Academy and put LeapAI into the hands of every graduate, so that we can measure how many move from training to their first online income.</p>
+    <ul class="ticks">
+      <li><b>Phase 1.</b> Recruit young women and underserved youth through universities, hubs and community groups.</li>
+      <li><b>Phase 2.</b> Run a free live cohort on visibility, pricing and getting paid, with daily support on WhatsApp.</li>
+      <li><b>Phase 3.</b> Give graduates LeapAI to find, apply for and track opportunities, and follow up at 30, 90 and 180 days.</li>
+    </ul>
+  </div>
+  <div class="card budget" aria-label="Proposed use of funds">
+    <div class="row"><b>Scholarships and free cohort delivery</b><span>40%</span></div><div class="bar"><i style="width:40%"></i></div><br>
+    <div class="row"><b>LeapAI development and hosting</b><span>30%</span></div><div class="bar"><i style="width:30%"></i></div><br>
+    <div class="row"><b>Data and smartphone access support</b><span>15%</span></div><div class="bar"><i style="width:15%"></i></div><br>
+    <div class="row"><b>Impact tracking and reporting</b><span>15%</span></div><div class="bar"><i style="width:15%"></i></div>
+  </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <div class="eyebrow">Team</div>
+  <h2>Led by young Africans who have lived the problem.</h2>
+  <div class="team">
+    <div class="member"><img src="https://leapai.glorianorvor.com/images/founder.jpg" alt="Gloria Norvor" loading="lazy"><div><h3>Gloria Norvor</h3><p style="margin:0;color:var(--soft)">Founder. Growth and marketing leader, former UX designer for UK and European tech companies, and LinkedIn coach to over 2,000 people. She created a LinkedIn account as a student looking for any opportunity, and it became her route to international work.</p></div></div>
+    <div class="member"><div class="avatar" aria-hidden="true">JO</div><div><h3>Joshua Odoi</h3><p style="margin:0;color:var(--soft)">Cofounder, LeapAI. Senior software developer with more than eight years of experience, leading the engineering of the LeapAI platform.</p></div></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b style="color:#fff">LinkedIn Visibility Academy</b><br>Accra, Ghana · Serving learners across Africa and beyond</div>
+  <div>Contact <a href="mailto:admin@glorianorvor.com">admin@glorianorvor.com</a><br><a href="https://www.linkedin.com/in/gloria-norvor/" target="_blank" rel="noopener">Gloria on LinkedIn</a> · <a href="https://academy.glorianorvor.com" target="_blank" rel="noopener">The Academy</a> · <a href="https://leapai.glorianorvor.com" target="_blank" rel="noopener">LeapAI</a></div>
+</div></footer>
+</body>
+</html>
