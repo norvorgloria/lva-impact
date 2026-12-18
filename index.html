@@ -215,6 +215,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:#C9D4FF}
 .sources{font-size:12px;color:#7E8DC2;margin-top:24px}
 .sources a{color:#9FB2F5}
+.watch{padding:120px 0 40px}
+.video{position:relative;max-width:1000px;margin:36px auto 0;aspect-ratio:16/9;border-radius:24px;overflow:hidden;cursor:pointer;background:#0B1B4D;box-shadow:0 30px 80px rgba(6,15,46,.25),0 0 0 1px rgba(61,107,255,.25)}
+.video img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.video:hover img{transform:scale(1.04)}
+.video::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(6,15,46,.75));pointer-events:none}
+.video[data-on]::after{display:none}
+.video .play{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:var(--yellow);z-index:2;box-shadow:0 0 0 0 rgba(255,212,59,.6);animation:ring 2.2s infinite}
+.video .play::before{content:"";position:absolute;left:38px;top:30px;border-left:30px solid var(--navy);border-top:18px solid transparent;border-bottom:18px solid transparent}
+@keyframes ring{70%{box-shadow:0 0 0 22px rgba(255,212,59,0)}100%{box-shadow:0 0 0 0 rgba(255,212,59,0)}}
+.video .vlabel{position:absolute;left:24px;bottom:20px;z-index:2;color:#fff;font-weight:700;font-family:"Space Grotesk";font-size:20px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:600px){.video .play{width:72px;height:72px;margin:-36px 0 0 -36px}.video .play::before{left:29px;top:22px;border-left-width:22px;border-top-width:14px;border-bottom-width:14px}.video .vlabel{font-size:16px}}
+.roadmap{display:grid;grid-template-columns:repeat(6,minmax(170px,1fr));gap:18px;margin-top:28px;position:relative;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x mandatory}
+.roadmap::before{content:"";position:absolute;left:18px;right:18px;top:24px;height:3px;background:linear-gradient(90deg,var(--blue),var(--yellow));border-radius:3px}
+.rm{position:relative;scroll-snap-align:start;padding-top:56px}
+.rm .dot{position:absolute;top:6px;left:0;width:38px;height:38px;border-radius:50%;background:#fff;border:3px solid var(--blue);display:grid;place-items:center;font-weight:700;font-family:"Space Grotesk";color:var(--blue);font-size:15px;transition:transform .3s}
+.rm:hover .dot{transform:scale(1.15)}
+.rm.next .dot{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+.rm b{display:block;font-family:"Space Grotesk";color:var(--navy2);font-size:17px;line-height:1.25}
+.rm p{margin:6px 0 0;color:var(--soft);font-size:14px}
+.rm.next b{color:var(--blue)}
+.quote .qa{display:block;font-family:Inter,sans-serif;font-size:14px;color:var(--soft);margin-top:10px;font-weight:600}
+.aiband{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.aiband span{background:rgba(255,212,59,.12);border:1px solid rgba(255,212,59,.35);color:var(--yellow);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -231,12 +255,12 @@ footer a{color:#C9D4FF}
   <div class="glow" aria-hidden="true"></div>
   <div class="wrap grid">
     <div>
-      <span class="kicker"><b></b>Now building LeapAI, our AI employment assistant</span>
-      <h1>Africa's young talent is <span class="hl">invisible.</span><br>We make it <span class="rotator" id="rot">hired.</span></h1>
+      <span class="kicker"><b></b>AI for good · Now building LeapAI, our AI employment assistant</span>
+      <h1>Africa's young talent is <span class="hl">invisible.</span><br>We make them <span class="rotator" id="rot">visible.</span></h1>
       <p class="lead">The LinkedIn Visibility Academy helps underserved young Africans, especially women, turn digital skills, visibility and AI into jobs, clients and income, using nothing more than a phone and the internet.</p>
       <div class="cta">
         <a class="btn y" href="#support">Back the next 10,000</a>
-        <a class="btn o" href="#story">Watch how it works</a>
+        <a class="btn o" href="#watch">▶ Watch their stories</a>
       </div>
     </div>
     <div class="portrait">
@@ -256,7 +280,17 @@ footer a{color:#C9D4FF}
   </div>
 </div>
 
-<section class="dark" id="problem" style="margin-top:80px">
+<section id="watch" class="watch">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <div class="eyebrow">Hear it from them</div>
+      <h2>Our learners tell the story better than we can.</h2>
+    </div>
+    <div class="video reveal" data-yt="F6oCbw-ss-I" role="button" tabindex="0" aria-label="Play our learner testimonial video"><img src="https://i.ytimg.com/vi/F6oCbw-ss-I/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/F6oCbw-ss-I/hqdefault.jpg" alt="Academy learners sharing their stories" loading="lazy"><span class="play"></span><span class="vlabel">Watch our learners' stories</span></div>
+  </div>
+</section>
+
+<section class="dark" id="problem">
   <div class="wrap">
     <div class="reveal">
       <div class="eyebrow">The problem</div>
@@ -284,12 +318,6 @@ footer a{color:#C9D4FF}
       <div class="eyebrow">Why this exists</div>
       <h2>It started with one student, one small phone and one profile.</h2>
       <p class="sub">In December 2019 Gloria Norvor was a university student in Accra looking for any opportunity at all. She opened a LinkedIn account on a tiny phone because a speaker told her to. A client in the UK found her through search and sent her a message. That one profile became her route to international work.</p>
-      <div class="timeline">
-        <div class="tl"><b>2019</b><p>Opens a LinkedIn account as a student with no network.</p></div>
-        <div class="tl"><b>First international client</b><p>A UK client finds her profile by search, then roles follow with teams in the UK, Germany, Switzerland and the US.</p></div>
-        <div class="tl"><b>0 to 34,000 followers in 12 months</b><p>No ads. Just a repeatable system of profile, content and outreach.</p></div>
-        <div class="tl"><b>The Academy</b><p>She turns that system into a programme so others can do the same. 2,000+ people trained across 30 countries so far.</p></div>
-      </div>
     </div>
     <div class="mosaic reveal">
       <img src="images/mest.jpg" alt="Gloria with a class of young founders at MEST Africa" loading="lazy">
@@ -297,6 +325,14 @@ footer a{color:#C9D4FF}
       <img src="images/workshop.jpg" alt="Gloria leading an Academy workshop in Accra" loading="lazy">
     </div>
   </div>
+  <div class="wrap"><h3 class="reveal" style="margin-top:64px">The journey so far</h3><div class="roadmap reveal">
+    <div class="rm"><span class="dot">1</span><b>2019, a student with no network</b><p>Opens a LinkedIn account on a tiny phone, looking for any opportunity.</p></div>
+    <div class="rm"><span class="dot">2</span><b>First international client</b><p>A client in the UK finds her profile through search and sends a message.</p></div>
+    <div class="rm"><span class="dot">3</span><b>A global career from Accra</b><p>Remote roles follow with teams in the UK, Germany, Switzerland and the US.</p></div>
+    <div class="rm"><span class="dot">4</span><b>0 to 34,000 followers</b><p>Built in 12 months with no ads, using a repeatable system.</p></div>
+    <div class="rm"><span class="dot">5</span><b>The Academy</b><p>The system becomes a programme. 2,000+ people trained across 30 countries.</p></div>
+    <div class="rm next"><span class="dot">6</span><b>Next: LeapAI and 10,000 earners</b><p>AI that helps every graduate find and win paid work.</p></div>
+  </div></div>
 </section>
 
 <section class="alt" id="approach">
@@ -382,9 +418,10 @@ footer a{color:#C9D4FF}
 <section class="dark" id="leapai">
   <div class="wrap leap">
     <div class="reveal">
-      <div class="eyebrow">Technology</div>
-      <h2>LeapAI: an AI employment assistant in every graduate's pocket.</h2>
+      <div class="eyebrow">Artificial intelligence for good</div>
+      <h2>LeapAI: AI that finds work for people, instead of replacing them.</h2>
       <p class="sub">Training opens the door. LeapAI walks people through it every single day. It is our emerging product, built to connect young Africans with income generating opportunities, give personalised career guidance and support their applications.</p>
+      <div class="aiband"><span>AI for good</span><span>Built in Africa, for Africa</span><span>Human in the loop</span><span>Privacy first</span></div>
       <div class="feat">
         <div><span class="n">1</span><span><b>Personal plan, live today</b>Users share their skills and goals, and LeapAI builds a step by step plan toward work or clients.</span></div>
         <div><span class="n">2</span><span><b>Daily opportunity scout</b>Remote jobs, gigs, grants and programmes that match each person and accept applicants from where they live.</span></div>
@@ -447,12 +484,15 @@ footer a{color:#C9D4FF}
   </div>
 </section>
 
-<section class="dark">
-  <div class="wrap now reveal">
-    <div class="eyebrow">Why now</div>
-    <h2>AI is rewriting work right now. Africa's young people cannot be left offline.</h2>
-    <p class="sub" style="margin:0 auto">The next decade of jobs will be found, won and done online. The young people who learn to be visible and to use AI today will lead it. The ones who do not will be left further behind. Back them now, while the window is open.</p>
-    <div class="cta" style="justify-content:center"><a class="btn y" href="#contact">Support the next 10,000</a></div>
+<section class="dark" id="documentary">
+  <div class="wrap">
+    <div class="now reveal">
+      <div class="eyebrow">Watch our documentary</div>
+      <h2>Everyone says AI will replace jobs. We are using it to create them.</h2>
+      <p class="sub" style="margin:0 auto">The next decade of work will be found, won and done online. Young Africans who learn to be visible and to use AI today will lead it. We made a documentary about what AI really means for their future, and why this is the moment to act.</p>
+    </div>
+    <div class="video reveal" data-yt="0f0qT5SyZmw" role="button" tabindex="0" aria-label="Play our documentary on AI and jobs"><img src="https://i.ytimg.com/vi/0f0qT5SyZmw/maxresdefault.jpg" data-fb="https://i.ytimg.com/vi/0f0qT5SyZmw/hqdefault.jpg" alt="Our documentary on AI and the future of work" loading="lazy"><span class="play"></span><span class="vlabel">Watch the documentary</span></div>
+    <div class="cta" style="justify-content:center;margin-top:36px"><a class="btn y" href="#contact">Support the next 10,000</a></div>
   </div>
 </section>
 
@@ -463,7 +503,8 @@ footer a{color:#C9D4FF}
       <div class="eyebrow">Founder</div>
       <h2>Gloria Norvor</h2>
       <p class="sub">Founder of the LinkedIn Visibility Academy and LeapAI. Gloria is a growth and marketing leader and former UX designer who has worked remotely with teams in the UK, Germany, Switzerland and the US, all from Accra. She has coached more than 2,000 people on visibility and client generation and built a LinkedIn community of over 34,000 with no ads. She holds a BA in Linguistics from the University of Ghana and a Google UX Design Professional Certificate.</p>
-      <p class="quote">"Offers must be seen for sales to happen. Talent must be seen for careers to happen. We make young Africans impossible to ignore."</p>
+      <p class="quote">"Only when it is dark enough can you see the stars."<span class="qa">Martin Luther King Jr.</span></p>
+      <p class="sub">Right now the job market is financially dark for young Africans, and darkest for young women. Jobs are scarce, networks are closed and many are being told that AI will take what little is left. I believe this is exactly when stars rise. The same AI people fear can become the light that leads them to work, and that is what we are building.</p>
       <div class="cta"><a class="btn b" href="https://www.linkedin.com/in/gloria-norvor/" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
     </div>
   </div>
@@ -495,7 +536,7 @@ footer a{color:#C9D4FF}
   function onScroll(){nav.classList.toggle('solid',window.scrollY>40)}
   window.addEventListener('scroll',onScroll);onScroll();
 
-  var words=['hired.','paid.','seen.','chosen.'],wi=0,rot=document.getElementById('rot');
+  var words=['visible.','seen.','hired.','paid.','chosen.'],wi=0,rot=document.getElementById('rot');
   setInterval(function(){wi=(wi+1)%words.length;rot.style.opacity=0;setTimeout(function(){rot.textContent=words[wi];rot.style.opacity=1},250)},2200);
   rot.style.transition='opacity .25s';
 
@@ -521,7 +562,8 @@ footer a{color:#C9D4FF}
   document.getElementById('lbx').addEventListener('click',close);lb.addEventListener('click',function(e){if(e.target===lb)close()});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 
-  document.querySelectorAll('img').forEach(function(im){im.addEventListener('error',function(){var f=im.closest('figure');if(f)f.style.display='none';else im.style.visibility='hidden'})});
+  document.querySelectorAll('img').forEach(function(im){im.addEventListener('error',function(){if(im.dataset.fb&&!im.dataset.tried){im.dataset.tried=1;im.src=im.dataset.fb;return}var f=im.closest('figure');if(f)f.style.display='none';else im.style.visibility='hidden'})});
+  document.querySelectorAll('.video').forEach(function(v){function play(){if(v.dataset.on)return;v.dataset.on=1;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.yt+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=v.getAttribute('aria-label');v.innerHTML='';v.appendChild(f);v.style.cursor='default'}v.addEventListener('click',play);v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();play()}})});
 
   var c=document.getElementById('net'),x=c.getContext('2d'),pts=[],W,H;
   function size(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}
